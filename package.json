@@ -1,6 +1,6 @@
 {
   "name": "hyoo_talks",
-  "version": "0.0.1",
+  "version": "0.0.20261221163111",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,11 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*",
+    "fake-indexeddb": "*"
+  },
   "keywords": [
     "$hyoo_talks",
     "$hyoo",
@@ -313,10 +318,5 @@
     "$mol_speech",
     "$mol_range2",
     "$mol_view_component"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*",
-    "fake-indexeddb": "*"
-  }
+  ]
 }
