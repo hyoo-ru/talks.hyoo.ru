@@ -1,6 +1,6 @@
 {
   "name": "hyoo_talks",
-  "version": "0.0.20261227140949",
+  "version": "0.0.20261228172707",
   "exports": {
     "node": {
       "import": "./node.mjs",
